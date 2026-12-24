@@ -49,7 +49,7 @@ products all live in `assets/js/seasons.js`.
 | Feb 15 to May 31 | Bridal Shower Games Bundle |
 | Jun 1 to Aug 31 | Operation Birthday Rescue |
 | Sep 1 to Oct 31 | Haunted Hollow |
-| Nov 1 to Nov 20 | Friendsgiving Party Games Bundle |
+| Nov 1 to Nov 20 | Stuffed & Stuck (Thanksgiving escape room) |
 | Nov 21 to Dec 21 | Murder at Holly Manor |
 | Dec 22 to Dec 31 | Uncorked (New Year's Eve) |
 
