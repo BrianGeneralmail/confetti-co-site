@@ -1,10 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (Google Tag Manager container GTM-5VGX4RQX → GA4 G-88L5MNETH3). Keep on every page, right after <head>. -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5VGX4RQX"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); </script>
+<!-- Google Tag Manager (container GTM-5VGX4RQX → GA4 G-88L5MNETH3). Keep on every page, right after <head>. -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5VGX4RQX');</script>
+<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://i.etsystatic.com">
 <title>Your Starter Kit — Confetti &amp; Co. Paper Shop</title>
 <meta name="description" content="Download your free Confetti & Co. Starter Kit — a fillable sample PDF plus how-to guide.">
 
@@ -15,22 +25,22 @@
 
 <style>
   /* ============ BRAND FONTS (self-hosted, exact Confetti & Co. kit) ============ */
-  @font-face{font-family:"Playfair Display";src:url("../assets/fonts/PlayfairDisplay-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap;}
-  @font-face{font-family:"Playfair Display";src:url("../assets/fonts/PlayfairDisplay-Medium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap;}
-  @font-face{font-family:"Playfair Display";src:url("../assets/fonts/PlayfairDisplay-SemiBold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap;}
-  @font-face{font-family:"Playfair Display";src:url("../assets/fonts/PlayfairDisplay-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap;}
-  @font-face{font-family:"Playfair Display";src:url("../assets/fonts/PlayfairDisplay-Italic.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap;}
-  @font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap;}
-  @font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-Medium.ttf") format("truetype");font-weight:500;font-style:normal;font-display:swap;}
-  @font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-SemiBold.ttf") format("truetype");font-weight:600;font-style:normal;font-display:swap;}
-  @font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap;}
-  @font-face{font-family:"Sacramento";src:url("../assets/fonts/Sacramento-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap;}
+  @font-face{font-family:"Playfair Display";src:url("../assets/fonts/PlayfairDisplay-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+  @font-face{font-family:"Playfair Display";src:url("../assets/fonts/PlayfairDisplay-Medium.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap;}
+  @font-face{font-family:"Playfair Display";src:url("../assets/fonts/PlayfairDisplay-SemiBold.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;}
+  @font-face{font-family:"Playfair Display";src:url("../assets/fonts/PlayfairDisplay-Bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;}
+  @font-face{font-family:"Playfair Display";src:url("../assets/fonts/PlayfairDisplay-Italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap;}
+  @font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
+  @font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-Medium.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap;}
+  @font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-SemiBold.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;}
+  @font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-Bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;}
+  @font-face{font-family:"Sacramento";src:url("../assets/fonts/Sacramento-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;}
 
   /* ============ TOKENS — exact Confetti & Co. palette ============ */
   :root{
     --cream:#FBF4E9;
     --ink:#3E3A34;
-    --terracotta:#E17B54;
+    --terracotta:#B4512C;
     --sage:#7E9B76;
     --marigold:#E0A93B;
     --dusty:#6E93A6;
@@ -69,7 +79,7 @@
   }
   .btn:hover{transform:translateY(-2px);}
   .btn-primary{background:var(--terracotta);color:var(--cream);}
-  .btn-primary:hover{background:#cf6a44;}
+  .btn-primary:hover{background:#94401F;}
   .btn-outline{background:transparent;color:var(--ink);border-color:var(--ink-15);}
   .btn-outline:hover{border-color:var(--ink);}
 
@@ -181,6 +191,9 @@
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5VGX4RQX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <!-- ============ NAV ============ -->
 <header class="site-nav">

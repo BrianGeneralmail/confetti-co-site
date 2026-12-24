@@ -3,10 +3,9 @@
 ## ⭐ November 2026 update: what changed and what still needs you
 
 ### Analytics and email signup — ✅ connected
-- **Google tag** (Tag Manager container `GTM-5VGX4RQX`, which sends to GA4
-  `G-88L5MNETH3`) is pasted right after `<head>` on every page, including all
-  blog posts, the privacy page, and the download page. Any new page you add
-  needs the same snippet in the same spot.
+- **Google Tag Manager** (container `GTM-5VGX4RQX`, which sends to GA4
+  `G-88L5MNETH3`) is on every page in two parts: a script right after `<head>`
+  and a `<noscript>` line right after `<body>`. Any new page needs both.
 - **Click tracking:** `assets/js/site.js` sends `etsy_click`, `signup_click`,
   and `sign_up` events through that Google tag, with a `site_section` value
   (`featured`, `occasions`, `blog-cta`, `blog-related`, …). It deliberately
@@ -40,20 +39,23 @@
 - **New pages:** `privacy.html` and `blog/index.html`, both in `sitemap.xml`.
 - **Click tracking, signup form, and menu code** live in `assets/js/site.js`, shared by every page.
 
-### Seasonal swap calendar (homepage)
-Search `index.html` for `SEASONAL` to find the three spots to change: the
-pill above the H1, the flagship, and the "More for the holidays" row.
+### Seasonal features: automatic (December 2026)
+The homepage picks its own season from today's date. Dates, wording, and
+products all live in `assets/js/seasons.js`.
 
-| When | Flagship | Pill / row theme |
-|---|---|---|
-| Mid-Nov to Dec 25 | Murder at Holly Manor | Christmas + New Year's |
-| Dec 26 to Jan 1 | Uncorked (New Year's Eve) | New Year's Eve |
-| January to Feb 14 | XOXO, You're Dead | Valentine's / Galentine's |
-| Spring | Bridal or Baby Shower bundles | Showers & graduation |
-| September to Oct 31 | Haunted Hollow | Halloween |
+| Dates | Featured kit |
+|---|---|
+| Jan 1 to Feb 14 | XOXO, You're Dead |
+| Feb 15 to May 31 | Bridal Shower Games Bundle |
+| Jun 1 to Aug 31 | Operation Birthday Rescue |
+| Sep 1 to Oct 31 | Haunted Hollow |
+| Nov 1 to Nov 20 | Friendsgiving Party Games Bundle |
+| Nov 21 to Dec 21 | Murder at Holly Manor |
+| Dec 22 to Dec 31 | Uncorked (New Year's Eve) |
 
-Also re-submit `sitemap.xml` in Google Search Console after uploading so
-Google picks up the new pages.
+Preview any season by adding `?season=` and one of: `valentines`, `showers`,
+`summer`, `halloween`, `thanksgiving`, `christmas`, `newyear`. Example:
+`https://confettiandcopapershop.com/?season=halloween`
 
 ### Product photos
 Photos load straight from Etsy's image server (your own listing photos), so
