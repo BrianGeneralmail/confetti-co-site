@@ -18,11 +18,12 @@
   var SHOP = "https://confetticopapershop.etsy.com/listing/";
   var IMG = "https://i.etsystatic.com/66786483/r/il/";
 
-  /* photo: the Etsy photo address, with the size part written as {size} */
+  /* page: optional, a page on this site showing the kit ("See inside the kit" link)
+     photo: the Etsy photo address, with the size part written as {size} */
   var PRODUCTS = {
     hollyManor:   { name: "Murder at Holly Manor", price: "$22.00", url: SHOP + "4556608887/murder-at-holly-manor-christmas-murder", photo: IMG + "04060a/8742850743/il_{size}.8742850743_kvcv.jpg", alt: "Christmas murder mystery dinner party printable kit", text: "A Christmas Eve whodunit for 10 players, adaptable for 8 to 12." },
     uncorked:     { name: "Uncorked: A New Year's Eve Whodunit", price: "$22.00", url: SHOP + "4556898896/uncorked-new-years-eve-whodunit-dinner", photo: IMG + "a72d1f/8742854065/il_{size}.8742854065_25t8.jpg", alt: "New Year's Eve murder mystery dinner party printable kit", text: "A murder in the family wine cellar, minutes before midnight. Fillable kit for 10 guests." },
-    xoxo:         { name: "XOXO, You're Dead", price: "$22.00", url: SHOP + "4558658834/valentines-day-murder-mystery-dinner", photo: IMG + "2353ff/8458500902/il_{size}.8458500902_aiba.jpg", alt: "Valentine's Day murder mystery dinner party printable kit", text: "A Valentine's gala whodunit for 10 players: dossiers, evidence, and a full host solution." },
+    xoxo:         { name: "XOXO, You're Dead", page: "/kits/xoxo-youre-dead-valentines-murder-mystery.html", price: "$22.00", url: SHOP + "4558658834/valentines-day-murder-mystery-dinner", photo: "/assets/img/kits/xoxo-cover.jpg", alt: "Valentine's Day murder mystery dinner party printable kit", text: "A Valentine's gala whodunit for 10 players: dossiers, evidence, and a full host solution." },
     cupid:        { name: "Cupid's Code: Valentine's Escape Room", price: "$17.00", url: SHOP + "4544107075/cupids-code-valentines-day-escape-room", photo: "/assets/img/scenes/cupids-code.jpg", alt: "Illustrated Valentine's Day table with printable escape room puzzles, hearts, and candles", text: "Five puzzles to beat the Ice Imp and unlock the Heart Vault. 3–8 players, ages 8+, 30–60 minutes." },
     hauntedHollow:{ name: "Haunted Hollow", price: "$20.00", url: SHOP + "4546596036/haunted-hollow-halloween-murder-mystery", photo: IMG + "e1b74b/8452773306/il_{size}.8452773306_sljj.jpg", alt: "Halloween murder mystery dinner party printable kit", text: "A small-town Halloween mystery for up to 15 players." },
     xmasEscape:   { name: "Christmas Escape Room Kit", price: "$16.00", url: SHOP + "4542994872/christmas-escape-room-kit-3-8-players", photo: IMG + "706193/8695022844/il_{size}.8695022844_83yr.jpg", alt: "Christmas printable escape room kit for families", text: "Help Mrs. Claus crack the safe before the sleigh leaves. 4 puzzles, 3–8 players, ages 10+." },
@@ -127,6 +128,8 @@
     text("starText", season.text); text("starDetails", season.details); text("starPrice", star.price);
     text("starButton", season.starButton); document.getElementById("starButton").href = star.url;
     document.getElementById("starArt").href = star.url;
+    var peek = document.getElementById("starPeek");
+    if (peek) { peek.hidden = !star.page; if (star.page) peek.href = star.page; }
     var img = document.getElementById("starPhoto"); img.alt = star.alt; img.src = photo(star, "794xN");
     text("rowHeading", season.rowHeading); fill("seasonRow", row);
     fill("allYearRow", ALL_YEAR.filter(function (k) { return k !== season.star && row.indexOf(k) < 0; }).slice(0, 4));

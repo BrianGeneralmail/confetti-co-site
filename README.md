@@ -244,3 +244,8 @@ If you outgrow the Mailchimp free tier or want a drag-and-drop editor instead
 of hand-editing HTML, Squarespace ($16–36/month) is the natural next step —
 but this bare-bones version is a fine place to prove out whether the traffic
 funnel converts before spending more.
+
+### Kit pages
+- `kits/xoxo-youre-dead-valentines-murder-mystery.html` shows real pages from the kit. If the PDF changes, replace
+  the `xoxo-*` images in `assets/img/kits/` and the sample in `assets/downloads/`.
+- Round 1 evidence is safe to show. Keep Rounds 2 and 3, the solution, the confession, and Roz's dossier offline: they give away the ending.

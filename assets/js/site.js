@@ -9,6 +9,7 @@
      etsy_click   – any click to Etsy (with site_section = where it came from)
      signup_click – any click to the Mailchimp landing page
      pin_save_click – any click on a Save to Pinterest button
+     sample_download – any click on a free sample PDF
      sign_up      – inline email form submitted
    Find them in GA4 under Reports → Engagement → Events.
 
@@ -35,6 +36,7 @@ var MAILCHIMP_FORM_ACTION = "https://mozmail.us1.list-manage.com/subscribe/post?
     if (/etsy\.com/.test(href)) name = "etsy_click";
     else if (/mailchi\.mp|list-manage\.com/.test(href)) name = "signup_click";
     else if (/pinterest\.com\/pin\/create/.test(href)) name = "pin_save_click";
+    else if (/\/assets\/downloads\/.*\.pdf/.test(href)) name = "sample_download";
     if (!name) return;
     gtag("event", name, {
       link_url: href,
