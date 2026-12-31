@@ -30,7 +30,7 @@
     stuffed:      { name: "Stuffed & Stuck: Thanksgiving Escape Room", price: "$17.00", url: SHOP + "4544343764/thanksgiving-escape-room-kit-stuffed", photo: "/assets/img/scenes/thanksgiving.jpg", alt: "Illustrated Thanksgiving table with printable escape room puzzles, pumpkins, and candles", text: "Five puzzles, one 5-digit code, and a feast to unlock. 3–8 players, ages 8+, 30–60 minutes." },
     friendsgiving:{ name: "Friendsgiving Party Games Bundle", price: "$5.00", url: SHOP + "4537384171/friendsgiving-party-games-bundle-trivia", photo: IMG + "217826/8296494845/il_{size}.8296494845_n7eq.jpg", alt: "Friendsgiving party games printable bundle", text: "Trivia and table games to keep the conversation going between courses." },
     ultimate:     { name: "Ultimate Party Games Bundle", price: "$5.00", url: SHOP + "4537411732/ultimate-party-games-bundle-editable-pdf", photo: IMG + "9325f8/8452181516/il_{size}.8452181516_e8pp.jpg", alt: "Ultimate printable party games bundle", text: "Trivia, would-you-rather, and charades for any get-together." },
-    birthday:     { name: "Operation Birthday Rescue", price: "$17.00", url: SHOP + "4556052701/operation-birthday-rescue-printable", photo: IMG + "ed34f9/8458512018/il_{size}.8458512018_lbpz.jpg", alt: "Kids birthday printable escape room", text: "A printable escape room for kids' birthdays, personalized with the birthday star's name." },
+    birthday:     { name: "Operation Birthday Rescue", price: "$14.00", url: SHOP + "4556052701/operation-birthday-rescue-printable", photo: "/assets/img/kits/birthday-rescue-cover.jpg", alt: "Kids birthday printable escape room", text: "A printable escape room for kids' birthdays, with two levels for ages 5–12 and a clue about the birthday star." },
     gender:       { name: "Gender Reveal Planning Kit", price: "$10.00", url: SHOP + "4550639750/gender-reveal-party-planning-reveal", photo: IMG + "d713d8/8453428796/il_{size}.8453428796_65r0.jpg", alt: "Gender reveal party planning kit printable", text: "9 fillable pages to plan the whole event, from guest list to reveal moment." },
     bridal:       { name: "Bridal Shower Games Bundle", price: "$10.99", url: SHOP + "4531622095/bridal-shower-games-bundle-20-printable", photo: IMG + "b95f3e/8327614614/il_{size}.8327614614_db8a.jpg", alt: "Boho bridal shower games printable bundle", text: "20 printable boho-styled games your bridal party will actually enjoy." },
     baby:         { name: "Baby Shower Games Bundle", price: "$5.00", url: SHOP + "4533709632/baby-shower-games-bundle-20-printable", photo: IMG + "b438d1/8458520798/il_{size}.8458520798_au9i.jpg", alt: "Gender-neutral baby shower games printable bundle", text: "20 gender-neutral games, including bingo, word scrambles, and advice cards." }
@@ -55,8 +55,8 @@
     { key: "summer", from: "06-01", to: "08-31", star: "birthday",
       pill: "A printable escape room for summer birthdays", heroButton: "Get the Birthday Escape Room",
       heading: "Summer birthdays, sorted", badge: "For kids' birthdays", script: "No locks, no props, no problem",
-      text: "Turn a birthday party into a mission. Operation Birthday Rescue is a ready-made printable escape room, personalized with the birthday star's name. Print it, hide the clues, and press start.",
-      details: "Personalized with one name · Print at home · Instant download", starButton: "Get the Escape Room on Etsy",
+      text: "Turn a birthday party into a mission. Operation Birthday Rescue is a ready-made printable escape room with two levels for ages 5–12 and a clue about the birthday star. Print it, hide the clues, and press start.",
+      details: "Ages 5–12 · Two levels · Print at home · Instant download", starButton: "Get the Escape Room on Etsy",
       rowHeading: "More for summer parties", row: ["ultimate", "gender", "bridal", "baby"] },
 
     { key: "halloween", from: "09-01", to: "10-31", star: "hauntedHollow",
